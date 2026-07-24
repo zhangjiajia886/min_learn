@@ -1,0 +1,19 @@
+# ─── 敏感信息（绝不提交）───
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ─── 日志与临时文件 ───
+*.log
+.jupyter.log
+.DS_Store
